@@ -1,6 +1,6 @@
 {
   "name": "invoicedock",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "license": "MIT",
@@ -15,7 +15,9 @@
     "start": "node server/index.mjs",
     "fixtures": "node scripts/fixtures.mjs",
     "test": "node --test test/*.test.mjs",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "product": "node scripts/product.mjs",
+    "showcase": "node scripts/build-showcase.mjs"
   },
   "dependencies": {
     "@napi-rs/canvas": "1.2.1",

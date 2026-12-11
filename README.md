@@ -1,5 +1,9 @@
 # InvoiceDock
 
+**Local product release 1.0** · [Watch the real product](https://semmalexx.github.io/invoicedock/) · [Download release](https://github.com/SemmAlexx/invoicedock/releases/tag/v1.0.0) · [User guide](docs/USER_GUIDE.md) · [Released scope](docs/RELEASE_SCOPE.md)
+
+The public walkthrough contains actual screens and a real local recording. Install the full application on your own machine with the prerequisite check, installer and launcher in the user guide.
+
 ### Reviewed, before recorded.
 
 An original Node.js / React workspace for **actual local OCR**, invoice review and
