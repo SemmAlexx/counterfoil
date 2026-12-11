@@ -42,3 +42,9 @@ Fields, match evidence, history, purchase orders and help had no page overflow a
 ## Follow-up polish
 
 P3: on narrow phones the full original is scaled down above the inspector; open/download Original for full-size reading. No alternate invoice artwork is generated to disguise that source constraint.
+
+## 1.2 name and current captures
+
+The user delegated a new product name: Counterfoil. The original selected reference retains its historical wordmark. Current 1.2 full and focused paired comparisons were reviewed with the real application; the working composition is retained. New screenshots were recaptured after the real build and backend restart. Canonical repository links use the new name; compatibility identifiers and private state remain stable. The current 390-pixel view passed without document overflow. No new P0/P1/P2 visual issue was introduced by the name change.
+
+The current overview/source/matching captures use actual NS-2050: 9 PUMP-01 units versus 8 received, with approval blocked. The separate decision-history capture is NS-2048, retaining its prior approval and reopening. Synthetic PDF text/fonts and actual OCR pixels are preserved, rather than altered to match the generated reference. The approved CSV download now uses counterfoil-approved.csv. The 23 domain/persistence checks passed again.

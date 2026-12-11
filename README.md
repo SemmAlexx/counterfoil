@@ -1,6 +1,6 @@
-# InvoiceDock
+# Counterfoil
 
-**Local product release 1.1** · [Watch the real product](https://semmalexx.github.io/invoicedock/) · [Download release](https://github.com/SemmAlexx/invoicedock/releases/tag/v1.1.0) · [User guide](docs/USER_GUIDE.md) · [Released scope](docs/RELEASE_SCOPE.md)
+**Local product release 1.2** · [Watch the real product](https://semmalexx.github.io/counterfoil/) · [Download release](https://github.com/SemmAlexx/counterfoil/releases/tag/v1.2.0) · [User guide](docs/USER_GUIDE.md) · [Released scope](docs/RELEASE_SCOPE.md)
 
 The public walkthrough contains current 1.1 application captures. Its separately labelled 1.0 recording preserves the earlier workflow. Install the full application on your own machine with the prerequisite check, installer and launcher in the user guide.
 
@@ -10,7 +10,7 @@ An original Node.js / React workspace for **actual local OCR**, invoice review a
 three-way matching. Read a PDF or PNG, inspect the observed source rows, reconcile
 against purchase orders and goods received, and record an explicit human decision.
 
-![Actual InvoiceDock interface with locally recognized synthetic invoice](docs/images/overview.png)
+![Actual Counterfoil interface with locally recognized synthetic invoice](docs/images/overview.png)
 
 This is a **local, single-operator reference** with synthetic examples. It has no
 email account, accounting connection, payment execution or production hosting.

@@ -71,7 +71,7 @@ const cases = [
 const expected = [];
 for (const c of cases) {
   const doc = await PDFDocument.create();
-  doc.setTitle("Synthetic InvoiceDock fixture");
+  doc.setTitle("Synthetic Counterfoil fixture");
   doc.setAuthor("SemmAlexx");
   doc.setCreationDate(new Date("2026-12-11T00:00:00Z"));
   doc.setModificationDate(new Date("2026-12-11T00:00:00Z"));

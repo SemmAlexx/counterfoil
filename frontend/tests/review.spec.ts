@@ -139,7 +139,7 @@ test("human reason enables approval; only approved record appears in real CSV do
     .getByRole("link", { name: "Export approved", exact: false })
     .click();
   const dl = await promise;
-  expect(dl.suggestedFilename()).toBe("invoicedock-approved.csv");
+  expect(dl.suggestedFilename()).toBe("counterfoil-approved.csv");
   const csv = await (await request.get("/api/export.csv")).text();
   expect(csv).toContain("NS-2048");
   expect(csv).not.toContain("NS-2049");

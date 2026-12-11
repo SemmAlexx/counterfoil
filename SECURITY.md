@@ -1,6 +1,6 @@
 # Security and trust boundary
 
-InvoiceDock is a local, unauthenticated, single-operator reference, not a production
+Counterfoil is a local, unauthenticated, single-operator reference, not a production
 accounts-payable system. Use GitHub issues for reproducible problems without
 including personal information, real invoices or credentials.
 

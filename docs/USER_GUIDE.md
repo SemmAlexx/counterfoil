@@ -1,4 +1,4 @@
-# InvoiceDock 1.1 — user guide
+# Counterfoil 1.1 — user guide
 
 A local OCR invoice review tool with source highlights, purchase-order and receipt matching, versioned human decisions and approved-only exports.
 

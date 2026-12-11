@@ -1,13 +1,13 @@
 {
-  "name": "invoicedock",
-  "version": "1.1.0",
+  "name": "counterfoil",
+  "version": "1.2.0",
   "private": true,
   "type": "module",
   "license": "MIT",
   "description": "Local OCR invoice review and three-way matching reference workspace",
   "repository": {
     "type": "git",
-    "url": "https://github.com/SemmAlexx/invoicedock.git"
+    "url": "https://github.com/SemmAlexx/counterfoil.git"
   },
   "scripts": {
     "check": "tsc --noEmit",

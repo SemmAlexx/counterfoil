@@ -334,9 +334,9 @@ function App() {
   return (
     <div className="app-shell">
       <header className="bench-header">
-        <a className="brand" href="/" aria-label="InvoiceDock home">
+        <a className="brand" href="/" aria-label="Counterfoil home">
           <FilesIcon size={25} weight="regular" />
-          <span>InvoiceDock</span>
+          <span>Counterfoil</span>
         </a>
         <details className="queue-menu">
           <summary aria-label="Open document queue">
@@ -483,7 +483,7 @@ function App() {
                 Export approved
               </a>
               <a
-                href="https://github.com/SemmAlexx/invoicedock"
+                href="https://github.com/SemmAlexx/counterfoil"
                 target="_blank"
                 rel="noreferrer"
               >

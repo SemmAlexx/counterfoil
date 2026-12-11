@@ -1,4 +1,4 @@
-# InvoiceDock 1.1 — released scope
+# Counterfoil 1.1 — released scope
 
 ## Delivered product
 

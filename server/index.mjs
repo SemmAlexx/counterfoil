@@ -96,7 +96,7 @@ const server = createServer(async (req, res) => {
       if (path === "/api/export.csv") {
         res.setHeader(
           "Content-Disposition",
-          'attachment; filename="invoicedock-approved.csv"',
+          'attachment; filename="counterfoil-approved.csv"',
         );
         send(200, store.exportCsv(), "text/csv; charset=utf-8");
         return;
@@ -236,7 +236,7 @@ try {
     }
   ready = true;
   console.log(
-    "InvoiceDock ready at " +
+    "Counterfoil ready at " +
       origin +
       "; local OCR, no external document service.",
   );
