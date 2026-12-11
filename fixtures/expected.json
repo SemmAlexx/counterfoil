@@ -1,0 +1,155 @@
+[
+  {
+    "file": "northstar-clean.pdf",
+    "fields": {
+      "vendor": "northstar",
+      "invoice": "NS-2048",
+      "date": "2026-12-10",
+      "currency": "USD",
+      "po": "PO-1042",
+      "subtotal": "600.00",
+      "tax": "60.00",
+      "total": "660.00",
+      "lines": [
+        {
+          "sku": "PUMP-01",
+          "quantity": "5",
+          "unitPrice": "100.00",
+          "amount": "500.00"
+        },
+        {
+          "sku": "VALVE-02",
+          "quantity": "4",
+          "unitPrice": "25.00",
+          "amount": "100.00"
+        }
+      ]
+    }
+  },
+  {
+    "file": "price-exception.pdf",
+    "fields": {
+      "vendor": "northstar",
+      "invoice": "NS-2049",
+      "date": "2026-12-10",
+      "currency": "USD",
+      "po": "PO-1042",
+      "subtotal": "210.00",
+      "tax": "21.00",
+      "total": "231.00",
+      "lines": [
+        {
+          "sku": "PUMP-01",
+          "quantity": "2",
+          "unitPrice": "105.00",
+          "amount": "210.00"
+        }
+      ]
+    }
+  },
+  {
+    "file": "receipt-shortfall.pdf",
+    "fields": {
+      "vendor": "northstar",
+      "invoice": "NS-2050",
+      "date": "2026-12-10",
+      "currency": "USD",
+      "po": "PO-1042",
+      "subtotal": "900.00",
+      "tax": "90.00",
+      "total": "990.00",
+      "lines": [
+        {
+          "sku": "PUMP-01",
+          "quantity": "9",
+          "unitPrice": "100.00",
+          "amount": "900.00"
+        }
+      ]
+    }
+  },
+  {
+    "file": "arithmetic-exception.pdf",
+    "fields": {
+      "vendor": "harbor",
+      "invoice": "HO-3041",
+      "date": "2026-12-10",
+      "currency": "USD",
+      "po": "PO-1043",
+      "subtotal": "125.00",
+      "tax": "12.50",
+      "total": "140.00",
+      "lines": [
+        {
+          "sku": "PAPER-01",
+          "quantity": "10",
+          "unitPrice": "12.50",
+          "amount": "125.00"
+        }
+      ]
+    }
+  },
+  {
+    "file": "harbor-clean.pdf",
+    "fields": {
+      "vendor": "harbor",
+      "invoice": "HO-3042",
+      "date": "2026-12-10",
+      "currency": "USD",
+      "po": "PO-1043",
+      "subtotal": "150.00",
+      "tax": "15.00",
+      "total": "165.00",
+      "lines": [
+        {
+          "sku": "PAPER-01",
+          "quantity": "12",
+          "unitPrice": "12.50",
+          "amount": "150.00"
+        }
+      ]
+    }
+  },
+  {
+    "file": "currency-exception.pdf",
+    "fields": {
+      "vendor": "harbor",
+      "invoice": "HO-3043",
+      "date": "2026-12-10",
+      "currency": "EUR",
+      "po": "PO-1043",
+      "subtotal": "37.50",
+      "tax": "3.75",
+      "total": "41.25",
+      "lines": [
+        {
+          "sku": "PAPER-01",
+          "quantity": "3",
+          "unitPrice": "12.50",
+          "amount": "37.50"
+        }
+      ]
+    }
+  },
+  {
+    "file": "harbor-raster.png",
+    "fields": {
+      "vendor": "harbor",
+      "invoice": "HO-3044",
+      "date": "2026-12-10",
+      "currency": "USD",
+      "po": "PO-1043",
+      "subtotal": "62.50",
+      "tax": "6.25",
+      "total": "68.75",
+      "lines": [
+        {
+          "sku": "PAPER-01",
+          "quantity": "5",
+          "unitPrice": "12.50",
+          "amount": "62.50"
+        }
+      ]
+    }
+  }
+]

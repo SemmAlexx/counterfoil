@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "vendors": [
+    { "id": "northstar", "name": "Northstar Components", "currency": "USD" },
+    { "id": "harbor", "name": "Harbor Office Supply", "currency": "USD" }
+  ],
+  "orders": [
+    {
+      "number": "PO-1042",
+      "vendor": "northstar",
+      "currency": "USD",
+      "lines": [
+        {
+          "sku": "PUMP-01",
+          "description": "Compact pump assembly",
+          "ordered": 10,
+          "received": 8,
+          "unitPrice": "100.00"
+        },
+        {
+          "sku": "VALVE-02",
+          "description": "Brass valve kit",
+          "ordered": 20,
+          "received": 20,
+          "unitPrice": "25.00"
+        }
+      ]
+    },
+    {
+      "number": "PO-1043",
+      "vendor": "harbor",
+      "currency": "USD",
+      "lines": [
+        {
+          "sku": "PAPER-01",
+          "description": "Recycled paper cartons",
+          "ordered": 40,
+          "received": 30,
+          "unitPrice": "12.50"
+        }
+      ]
+    }
+  ]
+}

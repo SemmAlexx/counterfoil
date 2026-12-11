@@ -1,0 +1,937 @@
+{
+  "date": "2026-12-11",
+  "scope": "Seven synthetic printed English documents, six PDFs and one PNG. Matching the generator layout is an in-distribution test, not independent evidence of arbitrary invoice accuracy.",
+  "correct": 63,
+  "total": 63,
+  "results": [
+    {
+      "file": "northstar-clean.pdf",
+      "confidence": 92,
+      "durationMs": 482,
+      "fields": [
+        {
+          "field": "vendor",
+          "expected": "northstar",
+          "observed": "northstar",
+          "pass": true
+        },
+        {
+          "field": "invoice",
+          "expected": "NS-2048",
+          "observed": "NS-2048",
+          "pass": true
+        },
+        {
+          "field": "date",
+          "expected": "2026-12-10",
+          "observed": "2026-12-10",
+          "pass": true
+        },
+        {
+          "field": "currency",
+          "expected": "USD",
+          "observed": "USD",
+          "pass": true
+        },
+        {
+          "field": "po",
+          "expected": "PO-1042",
+          "observed": "PO-1042",
+          "pass": true
+        },
+        {
+          "field": "subtotal",
+          "expected": "600.00",
+          "observed": "600.00",
+          "pass": true
+        },
+        {
+          "field": "tax",
+          "expected": "60.00",
+          "observed": "60.00",
+          "pass": true
+        },
+        {
+          "field": "total",
+          "expected": "660.00",
+          "observed": "660.00",
+          "pass": true
+        },
+        {
+          "field": "lines",
+          "expected": [
+            {
+              "sku": "PUMP-01",
+              "quantity": "5",
+              "unitPrice": "100.00",
+              "amount": "500.00"
+            },
+            {
+              "sku": "VALVE-02",
+              "quantity": "4",
+              "unitPrice": "25.00",
+              "amount": "100.00"
+            }
+          ],
+          "observed": [
+            {
+              "sku": "PUMP-01",
+              "quantity": "5",
+              "unitPrice": "100.00",
+              "amount": "500.00"
+            },
+            {
+              "sku": "VALVE-02",
+              "quantity": "4",
+              "unitPrice": "25.00",
+              "amount": "100.00"
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "validation": [
+        {
+          "code": "required",
+          "ok": true,
+          "label": "Required fields",
+          "detail": "All required fields present"
+        },
+        {
+          "code": "identity",
+          "ok": true,
+          "label": "Invoice identity and date",
+          "detail": "Valid identifier and calendar date"
+        },
+        {
+          "code": "vendor",
+          "ok": true,
+          "label": "Known supplier",
+          "detail": "Northstar Components"
+        },
+        {
+          "code": "order",
+          "ok": true,
+          "label": "Supplier / purchase order",
+          "detail": "PO-1042 belongs to northstar"
+        },
+        {
+          "code": "currency",
+          "ok": true,
+          "label": "Currency agreement",
+          "detail": "USD only; no currency conversion"
+        },
+        {
+          "code": "duplicate",
+          "ok": true,
+          "label": "Business duplicate",
+          "detail": "No active document with the same business key"
+        },
+        {
+          "code": "totals",
+          "ok": true,
+          "label": "Subtotal + tax = total",
+          "detail": "600.00 + 60.00 = 660.00"
+        },
+        {
+          "code": "lines",
+          "ok": true,
+          "label": "Line arithmetic",
+          "detail": "Line sum 600.00 must match subtotal"
+        },
+        {
+          "code": "match",
+          "ok": true,
+          "label": "Three-way quantity / price match",
+          "detail": "Invoice price and quantity must fit ordered AND received quantities after existing approvals"
+        }
+      ]
+    },
+    {
+      "file": "price-exception.pdf",
+      "confidence": 93,
+      "durationMs": 315,
+      "fields": [
+        {
+          "field": "vendor",
+          "expected": "northstar",
+          "observed": "northstar",
+          "pass": true
+        },
+        {
+          "field": "invoice",
+          "expected": "NS-2049",
+          "observed": "NS-2049",
+          "pass": true
+        },
+        {
+          "field": "date",
+          "expected": "2026-12-10",
+          "observed": "2026-12-10",
+          "pass": true
+        },
+        {
+          "field": "currency",
+          "expected": "USD",
+          "observed": "USD",
+          "pass": true
+        },
+        {
+          "field": "po",
+          "expected": "PO-1042",
+          "observed": "PO-1042",
+          "pass": true
+        },
+        {
+          "field": "subtotal",
+          "expected": "210.00",
+          "observed": "210.00",
+          "pass": true
+        },
+        {
+          "field": "tax",
+          "expected": "21.00",
+          "observed": "21.00",
+          "pass": true
+        },
+        {
+          "field": "total",
+          "expected": "231.00",
+          "observed": "231.00",
+          "pass": true
+        },
+        {
+          "field": "lines",
+          "expected": [
+            {
+              "sku": "PUMP-01",
+              "quantity": "2",
+              "unitPrice": "105.00",
+              "amount": "210.00"
+            }
+          ],
+          "observed": [
+            {
+              "sku": "PUMP-01",
+              "quantity": "2",
+              "unitPrice": "105.00",
+              "amount": "210.00"
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "validation": [
+        {
+          "code": "required",
+          "ok": true,
+          "label": "Required fields",
+          "detail": "All required fields present"
+        },
+        {
+          "code": "identity",
+          "ok": true,
+          "label": "Invoice identity and date",
+          "detail": "Valid identifier and calendar date"
+        },
+        {
+          "code": "vendor",
+          "ok": true,
+          "label": "Known supplier",
+          "detail": "Northstar Components"
+        },
+        {
+          "code": "order",
+          "ok": true,
+          "label": "Supplier / purchase order",
+          "detail": "PO-1042 belongs to northstar"
+        },
+        {
+          "code": "currency",
+          "ok": true,
+          "label": "Currency agreement",
+          "detail": "USD only; no currency conversion"
+        },
+        {
+          "code": "duplicate",
+          "ok": true,
+          "label": "Business duplicate",
+          "detail": "No active document with the same business key"
+        },
+        {
+          "code": "totals",
+          "ok": true,
+          "label": "Subtotal + tax = total",
+          "detail": "210.00 + 21.00 = 231.00"
+        },
+        {
+          "code": "lines",
+          "ok": true,
+          "label": "Line arithmetic",
+          "detail": "Line sum 210.00 must match subtotal"
+        },
+        {
+          "code": "match",
+          "ok": false,
+          "label": "Three-way quantity / price match",
+          "detail": "Invoice price and quantity must fit ordered AND received quantities after existing approvals"
+        }
+      ]
+    },
+    {
+      "file": "receipt-shortfall.pdf",
+      "confidence": 93,
+      "durationMs": 314,
+      "fields": [
+        {
+          "field": "vendor",
+          "expected": "northstar",
+          "observed": "northstar",
+          "pass": true
+        },
+        {
+          "field": "invoice",
+          "expected": "NS-2050",
+          "observed": "NS-2050",
+          "pass": true
+        },
+        {
+          "field": "date",
+          "expected": "2026-12-10",
+          "observed": "2026-12-10",
+          "pass": true
+        },
+        {
+          "field": "currency",
+          "expected": "USD",
+          "observed": "USD",
+          "pass": true
+        },
+        {
+          "field": "po",
+          "expected": "PO-1042",
+          "observed": "PO-1042",
+          "pass": true
+        },
+        {
+          "field": "subtotal",
+          "expected": "900.00",
+          "observed": "900.00",
+          "pass": true
+        },
+        {
+          "field": "tax",
+          "expected": "90.00",
+          "observed": "90.00",
+          "pass": true
+        },
+        {
+          "field": "total",
+          "expected": "990.00",
+          "observed": "990.00",
+          "pass": true
+        },
+        {
+          "field": "lines",
+          "expected": [
+            {
+              "sku": "PUMP-01",
+              "quantity": "9",
+              "unitPrice": "100.00",
+              "amount": "900.00"
+            }
+          ],
+          "observed": [
+            {
+              "sku": "PUMP-01",
+              "quantity": "9",
+              "unitPrice": "100.00",
+              "amount": "900.00"
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "validation": [
+        {
+          "code": "required",
+          "ok": true,
+          "label": "Required fields",
+          "detail": "All required fields present"
+        },
+        {
+          "code": "identity",
+          "ok": true,
+          "label": "Invoice identity and date",
+          "detail": "Valid identifier and calendar date"
+        },
+        {
+          "code": "vendor",
+          "ok": true,
+          "label": "Known supplier",
+          "detail": "Northstar Components"
+        },
+        {
+          "code": "order",
+          "ok": true,
+          "label": "Supplier / purchase order",
+          "detail": "PO-1042 belongs to northstar"
+        },
+        {
+          "code": "currency",
+          "ok": true,
+          "label": "Currency agreement",
+          "detail": "USD only; no currency conversion"
+        },
+        {
+          "code": "duplicate",
+          "ok": true,
+          "label": "Business duplicate",
+          "detail": "No active document with the same business key"
+        },
+        {
+          "code": "totals",
+          "ok": true,
+          "label": "Subtotal + tax = total",
+          "detail": "900.00 + 90.00 = 990.00"
+        },
+        {
+          "code": "lines",
+          "ok": true,
+          "label": "Line arithmetic",
+          "detail": "Line sum 900.00 must match subtotal"
+        },
+        {
+          "code": "match",
+          "ok": false,
+          "label": "Three-way quantity / price match",
+          "detail": "Invoice price and quantity must fit ordered AND received quantities after existing approvals"
+        }
+      ]
+    },
+    {
+      "file": "arithmetic-exception.pdf",
+      "confidence": 93,
+      "durationMs": 309,
+      "fields": [
+        {
+          "field": "vendor",
+          "expected": "harbor",
+          "observed": "harbor",
+          "pass": true
+        },
+        {
+          "field": "invoice",
+          "expected": "HO-3041",
+          "observed": "HO-3041",
+          "pass": true
+        },
+        {
+          "field": "date",
+          "expected": "2026-12-10",
+          "observed": "2026-12-10",
+          "pass": true
+        },
+        {
+          "field": "currency",
+          "expected": "USD",
+          "observed": "USD",
+          "pass": true
+        },
+        {
+          "field": "po",
+          "expected": "PO-1043",
+          "observed": "PO-1043",
+          "pass": true
+        },
+        {
+          "field": "subtotal",
+          "expected": "125.00",
+          "observed": "125.00",
+          "pass": true
+        },
+        {
+          "field": "tax",
+          "expected": "12.50",
+          "observed": "12.50",
+          "pass": true
+        },
+        {
+          "field": "total",
+          "expected": "140.00",
+          "observed": "140.00",
+          "pass": true
+        },
+        {
+          "field": "lines",
+          "expected": [
+            {
+              "sku": "PAPER-01",
+              "quantity": "10",
+              "unitPrice": "12.50",
+              "amount": "125.00"
+            }
+          ],
+          "observed": [
+            {
+              "sku": "PAPER-01",
+              "quantity": "10",
+              "unitPrice": "12.50",
+              "amount": "125.00"
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "validation": [
+        {
+          "code": "required",
+          "ok": true,
+          "label": "Required fields",
+          "detail": "All required fields present"
+        },
+        {
+          "code": "identity",
+          "ok": true,
+          "label": "Invoice identity and date",
+          "detail": "Valid identifier and calendar date"
+        },
+        {
+          "code": "vendor",
+          "ok": true,
+          "label": "Known supplier",
+          "detail": "Harbor Office Supply"
+        },
+        {
+          "code": "order",
+          "ok": true,
+          "label": "Supplier / purchase order",
+          "detail": "PO-1043 belongs to harbor"
+        },
+        {
+          "code": "currency",
+          "ok": true,
+          "label": "Currency agreement",
+          "detail": "USD only; no currency conversion"
+        },
+        {
+          "code": "duplicate",
+          "ok": true,
+          "label": "Business duplicate",
+          "detail": "No active document with the same business key"
+        },
+        {
+          "code": "totals",
+          "ok": false,
+          "label": "Subtotal + tax = total",
+          "detail": "125.00 + 12.50 = 140.00"
+        },
+        {
+          "code": "lines",
+          "ok": true,
+          "label": "Line arithmetic",
+          "detail": "Line sum 125.00 must match subtotal"
+        },
+        {
+          "code": "match",
+          "ok": true,
+          "label": "Three-way quantity / price match",
+          "detail": "Invoice price and quantity must fit ordered AND received quantities after existing approvals"
+        }
+      ]
+    },
+    {
+      "file": "harbor-clean.pdf",
+      "confidence": 93,
+      "durationMs": 320,
+      "fields": [
+        {
+          "field": "vendor",
+          "expected": "harbor",
+          "observed": "harbor",
+          "pass": true
+        },
+        {
+          "field": "invoice",
+          "expected": "HO-3042",
+          "observed": "HO-3042",
+          "pass": true
+        },
+        {
+          "field": "date",
+          "expected": "2026-12-10",
+          "observed": "2026-12-10",
+          "pass": true
+        },
+        {
+          "field": "currency",
+          "expected": "USD",
+          "observed": "USD",
+          "pass": true
+        },
+        {
+          "field": "po",
+          "expected": "PO-1043",
+          "observed": "PO-1043",
+          "pass": true
+        },
+        {
+          "field": "subtotal",
+          "expected": "150.00",
+          "observed": "150.00",
+          "pass": true
+        },
+        {
+          "field": "tax",
+          "expected": "15.00",
+          "observed": "15.00",
+          "pass": true
+        },
+        {
+          "field": "total",
+          "expected": "165.00",
+          "observed": "165.00",
+          "pass": true
+        },
+        {
+          "field": "lines",
+          "expected": [
+            {
+              "sku": "PAPER-01",
+              "quantity": "12",
+              "unitPrice": "12.50",
+              "amount": "150.00"
+            }
+          ],
+          "observed": [
+            {
+              "sku": "PAPER-01",
+              "quantity": "12",
+              "unitPrice": "12.50",
+              "amount": "150.00"
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "validation": [
+        {
+          "code": "required",
+          "ok": true,
+          "label": "Required fields",
+          "detail": "All required fields present"
+        },
+        {
+          "code": "identity",
+          "ok": true,
+          "label": "Invoice identity and date",
+          "detail": "Valid identifier and calendar date"
+        },
+        {
+          "code": "vendor",
+          "ok": true,
+          "label": "Known supplier",
+          "detail": "Harbor Office Supply"
+        },
+        {
+          "code": "order",
+          "ok": true,
+          "label": "Supplier / purchase order",
+          "detail": "PO-1043 belongs to harbor"
+        },
+        {
+          "code": "currency",
+          "ok": true,
+          "label": "Currency agreement",
+          "detail": "USD only; no currency conversion"
+        },
+        {
+          "code": "duplicate",
+          "ok": true,
+          "label": "Business duplicate",
+          "detail": "No active document with the same business key"
+        },
+        {
+          "code": "totals",
+          "ok": true,
+          "label": "Subtotal + tax = total",
+          "detail": "150.00 + 15.00 = 165.00"
+        },
+        {
+          "code": "lines",
+          "ok": true,
+          "label": "Line arithmetic",
+          "detail": "Line sum 150.00 must match subtotal"
+        },
+        {
+          "code": "match",
+          "ok": true,
+          "label": "Three-way quantity / price match",
+          "detail": "Invoice price and quantity must fit ordered AND received quantities after existing approvals"
+        }
+      ]
+    },
+    {
+      "file": "currency-exception.pdf",
+      "confidence": 93,
+      "durationMs": 313,
+      "fields": [
+        {
+          "field": "vendor",
+          "expected": "harbor",
+          "observed": "harbor",
+          "pass": true
+        },
+        {
+          "field": "invoice",
+          "expected": "HO-3043",
+          "observed": "HO-3043",
+          "pass": true
+        },
+        {
+          "field": "date",
+          "expected": "2026-12-10",
+          "observed": "2026-12-10",
+          "pass": true
+        },
+        {
+          "field": "currency",
+          "expected": "EUR",
+          "observed": "EUR",
+          "pass": true
+        },
+        {
+          "field": "po",
+          "expected": "PO-1043",
+          "observed": "PO-1043",
+          "pass": true
+        },
+        {
+          "field": "subtotal",
+          "expected": "37.50",
+          "observed": "37.50",
+          "pass": true
+        },
+        {
+          "field": "tax",
+          "expected": "3.75",
+          "observed": "3.75",
+          "pass": true
+        },
+        {
+          "field": "total",
+          "expected": "41.25",
+          "observed": "41.25",
+          "pass": true
+        },
+        {
+          "field": "lines",
+          "expected": [
+            {
+              "sku": "PAPER-01",
+              "quantity": "3",
+              "unitPrice": "12.50",
+              "amount": "37.50"
+            }
+          ],
+          "observed": [
+            {
+              "sku": "PAPER-01",
+              "quantity": "3",
+              "unitPrice": "12.50",
+              "amount": "37.50"
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "validation": [
+        {
+          "code": "required",
+          "ok": true,
+          "label": "Required fields",
+          "detail": "All required fields present"
+        },
+        {
+          "code": "identity",
+          "ok": true,
+          "label": "Invoice identity and date",
+          "detail": "Valid identifier and calendar date"
+        },
+        {
+          "code": "vendor",
+          "ok": true,
+          "label": "Known supplier",
+          "detail": "Harbor Office Supply"
+        },
+        {
+          "code": "order",
+          "ok": true,
+          "label": "Supplier / purchase order",
+          "detail": "PO-1043 belongs to harbor"
+        },
+        {
+          "code": "currency",
+          "ok": false,
+          "label": "Currency agreement",
+          "detail": "USD only; no currency conversion"
+        },
+        {
+          "code": "duplicate",
+          "ok": true,
+          "label": "Business duplicate",
+          "detail": "No active document with the same business key"
+        },
+        {
+          "code": "totals",
+          "ok": true,
+          "label": "Subtotal + tax = total",
+          "detail": "37.50 + 3.75 = 41.25"
+        },
+        {
+          "code": "lines",
+          "ok": true,
+          "label": "Line arithmetic",
+          "detail": "Line sum 37.50 must match subtotal"
+        },
+        {
+          "code": "match",
+          "ok": true,
+          "label": "Three-way quantity / price match",
+          "detail": "Invoice price and quantity must fit ordered AND received quantities after existing approvals"
+        }
+      ]
+    },
+    {
+      "file": "harbor-raster.png",
+      "confidence": 94,
+      "durationMs": 303,
+      "fields": [
+        {
+          "field": "vendor",
+          "expected": "harbor",
+          "observed": "harbor",
+          "pass": true
+        },
+        {
+          "field": "invoice",
+          "expected": "HO-3044",
+          "observed": "HO-3044",
+          "pass": true
+        },
+        {
+          "field": "date",
+          "expected": "2026-12-10",
+          "observed": "2026-12-10",
+          "pass": true
+        },
+        {
+          "field": "currency",
+          "expected": "USD",
+          "observed": "USD",
+          "pass": true
+        },
+        {
+          "field": "po",
+          "expected": "PO-1043",
+          "observed": "PO-1043",
+          "pass": true
+        },
+        {
+          "field": "subtotal",
+          "expected": "62.50",
+          "observed": "62.50",
+          "pass": true
+        },
+        {
+          "field": "tax",
+          "expected": "6.25",
+          "observed": "6.25",
+          "pass": true
+        },
+        {
+          "field": "total",
+          "expected": "68.75",
+          "observed": "68.75",
+          "pass": true
+        },
+        {
+          "field": "lines",
+          "expected": [
+            {
+              "sku": "PAPER-01",
+              "quantity": "5",
+              "unitPrice": "12.50",
+              "amount": "62.50"
+            }
+          ],
+          "observed": [
+            {
+              "sku": "PAPER-01",
+              "quantity": "5",
+              "unitPrice": "12.50",
+              "amount": "62.50"
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "validation": [
+        {
+          "code": "required",
+          "ok": true,
+          "label": "Required fields",
+          "detail": "All required fields present"
+        },
+        {
+          "code": "identity",
+          "ok": true,
+          "label": "Invoice identity and date",
+          "detail": "Valid identifier and calendar date"
+        },
+        {
+          "code": "vendor",
+          "ok": true,
+          "label": "Known supplier",
+          "detail": "Harbor Office Supply"
+        },
+        {
+          "code": "order",
+          "ok": true,
+          "label": "Supplier / purchase order",
+          "detail": "PO-1043 belongs to harbor"
+        },
+        {
+          "code": "currency",
+          "ok": true,
+          "label": "Currency agreement",
+          "detail": "USD only; no currency conversion"
+        },
+        {
+          "code": "duplicate",
+          "ok": true,
+          "label": "Business duplicate",
+          "detail": "No active document with the same business key"
+        },
+        {
+          "code": "totals",
+          "ok": true,
+          "label": "Subtotal + tax = total",
+          "detail": "62.50 + 6.25 = 68.75"
+        },
+        {
+          "code": "lines",
+          "ok": true,
+          "label": "Line arithmetic",
+          "detail": "Line sum 62.50 must match subtotal"
+        },
+        {
+          "code": "match",
+          "ok": true,
+          "label": "Three-way quantity / price match",
+          "detail": "Invoice price and quantity must fit ordered AND received quantities after existing approvals"
+        }
+      ]
+    }
+  ]
+}

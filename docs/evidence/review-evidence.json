@@ -1,0 +1,613 @@
+{
+  "document": {
+    "id": "46aebf69-d6ba-48e3-a467-fdf3e9e6196d",
+    "name": "price-exception.pdf",
+    "mime": "application/pdf",
+    "sha256": "26102f4fe4032ace429a05e98e2a875ba1462dd905b2d4c3983ee30e7b231474",
+    "status": "approved",
+    "version": 4,
+    "fields": {
+      "vendor": "northstar",
+      "invoice": "NS-2049",
+      "date": "2026-12-10",
+      "currency": "USD",
+      "po": "PO-1042",
+      "subtotal": "200.00",
+      "tax": "20.00",
+      "total": "220.00",
+      "lines": [
+        {
+          "sku": "PUMP-01",
+          "quantity": "2",
+          "unitPrice": "100.00",
+          "amount": "200.00"
+        }
+      ]
+    },
+    "extraction": {
+      "engine": {
+        "name": "Tesseract.js",
+        "version": "7.0.0",
+        "language": "eng",
+        "model": "@tesseract.js-data/eng 1.0.0 / 4.0.0",
+        "pdf": "PDF.js 6.5.438"
+      },
+      "confidence": 93,
+      "lines": [
+        {
+          "page": 1,
+          "text": "INVOICE",
+          "confidence": 95,
+          "bbox": {
+            "x": 0.0727124183006536,
+            "y": 0.041666666666666664,
+            "width": 0.17565359477124182,
+            "height": 0.023989898989898985
+          }
+        },
+        {
+          "page": 1,
+          "text": "HETIC DOCUMENT / NO P.     ENT DUE",
+          "confidence": 88,
+          "bbox": {
+            "x": 0.10947712418300654,
+            "y": 0.0845959595959596,
+            "width": 0.27532679738562094,
+            "height": 0.007575757575757583
+          }
+        },
+        {
+          "page": 1,
+          "text": "Supplier: Northstar Components",
+          "confidence": 96,
+          "bbox": {
+            "x": 0.06944444444444445,
+            "y": 0.14709595959595959,
+            "width": 0.30147058823529416,
+            "height": 0.015782828282828287
+          }
+        },
+        {
+          "page": 1,
+          "text": "Invoice: NS-2049",
+          "confidence": 91,
+          "bbox": {
+            "x": 0.07026143790849673,
+            "y": 0.17992424242424243,
+            "width": 0.16013071895424835,
+            "height": 0.011994949494949503
+          }
+        },
+        {
+          "page": 1,
+          "text": "Date: 2026-12-10",
+          "confidence": 96,
+          "bbox": {
+            "x": 0.07026143790849673,
+            "y": 0.21338383838383837,
+            "width": 0.16258169934640523,
+            "height": 0.011363636363636354
+          }
+        },
+        {
+          "page": 1,
+          "text": "Currency: USD",
+          "confidence": 96,
+          "bbox": {
+            "x": 0.06944444444444445,
+            "y": 0.24621212121212122,
+            "width": 0.14133986928104575,
+            "height": 0.014520202020202044
+          }
+        },
+        {
+          "page": 1,
+          "text": "PO: PO-1042",
+          "confidence": 91,
+          "bbox": {
+            "x": 0.07026143790849673,
+            "y": 0.27904040404040403,
+            "width": 0.125,
+            "height": 0.011363636363636354
+          }
+        },
+        {
+          "page": 1,
+          "text": "ITEM CODE      QTY      UNIT PRICE      AMOUNT",
+          "confidence": 95,
+          "bbox": {
+            "x": 0.07026143790849673,
+            "y": 0.37626262626262624,
+            "width": 0.5620915032679739,
+            "height": 0.01073232323232326
+          }
+        },
+        {
+          "page": 1,
+          "text": "PUMP-01        2        105.00          210.00",
+          "confidence": 95,
+          "bbox": {
+            "x": 0.06944444444444445,
+            "y": 0.4286616161616162,
+            "width": 0.5620915032679739,
+            "height": 0.01010101010101011
+          }
+        },
+        {
+          "page": 1,
+          "text": "Subtotal: 210.00",
+          "confidence": 96,
+          "bbox": {
+            "x": 0.5408496732026143,
+            "y": 0.5265151515151515,
+            "width": 0.16421568627450978,
+            "height": 0.012626262626262652
+          }
+        },
+        {
+          "page": 1,
+          "text": "Tax: 21.00",
+          "confidence": 96,
+          "bbox": {
+            "x": 0.5400326797385621,
+            "y": 0.5643939393939394,
+            "width": 0.10620915032679734,
+            "height": 0.012626262626262652
+          }
+        },
+        {
+          "page": 1,
+          "text": "Total: 231.00",
+          "confidence": 96,
+          "bbox": {
+            "x": 0.5400326797385621,
+            "y": 0.6022727272727273,
+            "width": 0.13153594771241828,
+            "height": 0.012626262626262652
+          }
+        },
+        {
+          "page": 1,
+          "text": "Reference fixture. Not a real supplier invoice.",
+          "confidence": 96,
+          "bbox": {
+            "x": 0.07026143790849673,
+            "y": 0.9059343434343434,
+            "width": 0.32271241830065367,
+            "height": 0.011994949494949503
+          }
+        },
+        {
+          "page": 1,
+          "text": "No bank details or customer information.",
+          "confidence": 95,
+          "bbox": {
+            "x": 0.07026143790849673,
+            "y": 0.9286616161616161,
+            "width": 0.29003267973856217,
+            "height": 0.009469696969697017
+          }
+        }
+      ],
+      "rawLines": [
+        {
+          "page": 1,
+          "text": "INVOICE",
+          "confidence": 95,
+          "bbox": {
+            "x": 0.0727124183006536,
+            "y": 0.041666666666666664,
+            "width": 0.17565359477124182,
+            "height": 0.023989898989898988
+          }
+        },
+        {
+          "page": 1,
+          "text": "HETIC DOCUMENT / NO P.     ENT DUE",
+          "confidence": 88,
+          "bbox": {
+            "x": 0.10947712418300654,
+            "y": 0.0845959595959596,
+            "width": 0.27532679738562094,
+            "height": 0.007575757575757576
+          }
+        },
+        {
+          "page": 1,
+          "text": "Supplier: Northstar Components",
+          "confidence": 96,
+          "bbox": {
+            "x": 0.06944444444444445,
+            "y": 0.14709595959595959,
+            "width": 0.3014705882352941,
+            "height": 0.015782828282828284
+          }
+        },
+        {
+          "page": 1,
+          "text": "Invoice: NS-2049",
+          "confidence": 91,
+          "bbox": {
+            "x": 0.07026143790849673,
+            "y": 0.17992424242424243,
+            "width": 0.16013071895424835,
+            "height": 0.011994949494949494
+          }
+        },
+        {
+          "page": 1,
+          "text": "Date: 2026-12-10",
+          "confidence": 96,
+          "bbox": {
+            "x": 0.07026143790849673,
+            "y": 0.21338383838383837,
+            "width": 0.16258169934640523,
+            "height": 0.011363636363636364
+          }
+        },
+        {
+          "page": 1,
+          "text": "Currency: USD",
+          "confidence": 96,
+          "bbox": {
+            "x": 0.06944444444444445,
+            "y": 0.24621212121212122,
+            "width": 0.14133986928104575,
+            "height": 0.01452020202020202
+          }
+        },
+        {
+          "page": 1,
+          "text": "PO: PO-1042",
+          "confidence": 91,
+          "bbox": {
+            "x": 0.07026143790849673,
+            "y": 0.27904040404040403,
+            "width": 0.125,
+            "height": 0.011363636363636364
+          }
+        },
+        {
+          "page": 1,
+          "text": "ITEM CODE      QTY      UNIT PRICE      AMOUNT",
+          "confidence": 95,
+          "bbox": {
+            "x": 0.07026143790849673,
+            "y": 0.37626262626262624,
+            "width": 0.5620915032679739,
+            "height": 0.010732323232323232
+          }
+        },
+        {
+          "page": 1,
+          "text": "PUMP-01        2        105.00          210.00",
+          "confidence": 95,
+          "bbox": {
+            "x": 0.06944444444444445,
+            "y": 0.4286616161616162,
+            "width": 0.5620915032679739,
+            "height": 0.010101010101010102
+          }
+        },
+        {
+          "page": 1,
+          "text": "Subtotal: 210.00",
+          "confidence": 96,
+          "bbox": {
+            "x": 0.5408496732026143,
+            "y": 0.5265151515151515,
+            "width": 0.1642156862745098,
+            "height": 0.012626262626262626
+          }
+        },
+        {
+          "page": 1,
+          "text": "Tax: 21.00",
+          "confidence": 96,
+          "bbox": {
+            "x": 0.5400326797385621,
+            "y": 0.5643939393939394,
+            "width": 0.10620915032679738,
+            "height": 0.012626262626262626
+          }
+        },
+        {
+          "page": 1,
+          "text": "Total: 231.00",
+          "confidence": 96,
+          "bbox": {
+            "x": 0.5400326797385621,
+            "y": 0.6022727272727273,
+            "width": 0.1315359477124183,
+            "height": 0.012626262626262626
+          }
+        },
+        {
+          "page": 1,
+          "text": "Reference fixture. Not a real supplier invoice.",
+          "confidence": 96,
+          "bbox": {
+            "x": 0.07026143790849673,
+            "y": 0.9059343434343434,
+            "width": 0.3227124183006536,
+            "height": 0.011994949494949494
+          }
+        },
+        {
+          "page": 1,
+          "text": "No bank details or customer information.",
+          "confidence": 95,
+          "bbox": {
+            "x": 0.07026143790849673,
+            "y": 0.9286616161616161,
+            "width": 0.2900326797385621,
+            "height": 0.00946969696969697
+          }
+        }
+      ],
+      "sources": {
+        "vendor": 2,
+        "invoice": 3,
+        "date": 4,
+        "currency": 5,
+        "po": 6,
+        "line-0": 8,
+        "subtotal": 9,
+        "tax": 10,
+        "total": 11
+      },
+      "durationMs": 330
+    },
+    "error": null,
+    "created": "2026-12-11T07:16:40.588Z",
+    "updated": "2026-12-11T07:16:43.315Z",
+    "checks": [
+      {
+        "code": "required",
+        "ok": true,
+        "label": "Required fields",
+        "detail": "All required fields present"
+      },
+      {
+        "code": "identity",
+        "ok": true,
+        "label": "Invoice identity and date",
+        "detail": "Valid identifier and calendar date"
+      },
+      {
+        "code": "vendor",
+        "ok": true,
+        "label": "Known supplier",
+        "detail": "Northstar Components"
+      },
+      {
+        "code": "order",
+        "ok": true,
+        "label": "Supplier / purchase order",
+        "detail": "PO-1042 belongs to northstar"
+      },
+      {
+        "code": "currency",
+        "ok": true,
+        "label": "Currency agreement",
+        "detail": "USD only; no currency conversion"
+      },
+      {
+        "code": "duplicate",
+        "ok": true,
+        "label": "Business duplicate",
+        "detail": "No active document with the same business key"
+      },
+      {
+        "code": "totals",
+        "ok": true,
+        "label": "Subtotal + tax = total",
+        "detail": "200.00 + 20.00 = 220.00"
+      },
+      {
+        "code": "lines",
+        "ok": true,
+        "label": "Line arithmetic",
+        "detail": "Line sum 200.00 must match subtotal"
+      },
+      {
+        "code": "match",
+        "ok": true,
+        "label": "Three-way quantity / price match",
+        "detail": "Invoice price and quantity must fit ordered AND received quantities after existing approvals"
+      }
+    ],
+    "matching": [
+      {
+        "sku": "PUMP-01",
+        "quantity": "2",
+        "received": 8,
+        "ordered": 10,
+        "allocated": 0,
+        "available": 8,
+        "unitPrice": "100.00",
+        "ok": true
+      }
+    ],
+    "canApprove": true,
+    "events": [
+      {
+        "id": 2,
+        "kind": "uploaded",
+        "note": "Local file accepted",
+        "details": {
+          "sha256": "26102f4fe4032ace429a05e98e2a875ba1462dd905b2d4c3983ee30e7b231474",
+          "bytes": 1629,
+          "mime": "application/pdf"
+        },
+        "created": "2026-12-11T07:16:40.588Z"
+      },
+      {
+        "id": 5,
+        "kind": "extracted",
+        "note": "Actual local OCR completed",
+        "details": {
+          "engine": {
+            "name": "Tesseract.js",
+            "version": "7.0.0",
+            "language": "eng",
+            "model": "@tesseract.js-data/eng 1.0.0 / 4.0.0",
+            "pdf": "PDF.js 6.5.438"
+          },
+          "pages": 1,
+          "confidence": 93
+        },
+        "created": "2026-12-11T07:16:41.348Z"
+      },
+      {
+        "id": 11,
+        "kind": "save",
+        "note": "Adjusted synthetic fixture values to test the correction trail.",
+        "details": {
+          "from": "review",
+          "to": "review",
+          "before": {
+            "vendor": "northstar",
+            "invoice": "NS-2049",
+            "date": "2026-12-10",
+            "currency": "USD",
+            "po": "PO-1042",
+            "subtotal": "210.00",
+            "tax": "21.00",
+            "total": "231.00",
+            "lines": [
+              {
+                "sku": "PUMP-01",
+                "quantity": "2",
+                "unitPrice": "105.00",
+                "amount": "210.00"
+              }
+            ]
+          },
+          "after": {
+            "vendor": "northstar",
+            "invoice": "NS-2049",
+            "date": "2026-12-10",
+            "currency": "USD",
+            "po": "PO-1042",
+            "subtotal": "200.00",
+            "tax": "20.00",
+            "total": "220.00",
+            "lines": [
+              {
+                "sku": "PUMP-01",
+                "quantity": "2",
+                "unitPrice": "100.00",
+                "amount": "200.00"
+              }
+            ]
+          },
+          "referenceRevision": 1
+        },
+        "created": "2026-12-11T07:16:43.249Z"
+      },
+      {
+        "id": 12,
+        "kind": "approve",
+        "note": "Adjusted synthetic fixture values to test the correction trail.",
+        "details": {
+          "from": "review",
+          "to": "approved",
+          "before": {
+            "vendor": "northstar",
+            "invoice": "NS-2049",
+            "date": "2026-12-10",
+            "currency": "USD",
+            "po": "PO-1042",
+            "subtotal": "200.00",
+            "tax": "20.00",
+            "total": "220.00",
+            "lines": [
+              {
+                "sku": "PUMP-01",
+                "quantity": "2",
+                "unitPrice": "100.00",
+                "amount": "200.00"
+              }
+            ]
+          },
+          "after": {
+            "vendor": "northstar",
+            "invoice": "NS-2049",
+            "date": "2026-12-10",
+            "currency": "USD",
+            "po": "PO-1042",
+            "subtotal": "200.00",
+            "tax": "20.00",
+            "total": "220.00",
+            "lines": [
+              {
+                "sku": "PUMP-01",
+                "quantity": "2",
+                "unitPrice": "100.00",
+                "amount": "200.00"
+              }
+            ]
+          },
+          "referenceRevision": 1
+        },
+        "created": "2026-12-11T07:16:43.315Z"
+      }
+    ],
+    "pages": [1]
+  },
+  "reference": {
+    "version": 1,
+    "vendors": [
+      {
+        "id": "northstar",
+        "name": "Northstar Components",
+        "currency": "USD"
+      },
+      {
+        "id": "harbor",
+        "name": "Harbor Office Supply",
+        "currency": "USD"
+      }
+    ],
+    "orders": [
+      {
+        "number": "PO-1042",
+        "vendor": "northstar",
+        "currency": "USD",
+        "lines": [
+          {
+            "sku": "PUMP-01",
+            "description": "Compact pump assembly",
+            "ordered": 10,
+            "received": 8,
+            "unitPrice": "100.00"
+          },
+          {
+            "sku": "VALVE-02",
+            "description": "Brass valve kit",
+            "ordered": 20,
+            "received": 20,
+            "unitPrice": "25.00"
+          }
+        ]
+      },
+      {
+        "number": "PO-1043",
+        "vendor": "harbor",
+        "currency": "USD",
+        "lines": [
+          {
+            "sku": "PAPER-01",
+            "description": "Recycled paper cartons",
+            "ordered": 40,
+            "received": 30,
+            "unitPrice": "12.50"
+          }
+        ]
+      }
+    ],
+    "revision": 1
+  },
+  "scope": "Original OCR evidence and local reviewer decisions; no accounting posting."
+}
