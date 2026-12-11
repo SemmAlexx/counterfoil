@@ -50,3 +50,9 @@ This is an original self-initiated product developed with AI assistance. Public 
 [23 domain/persistence checks and 22 browser/HTTP scenarios; 63/63 field groups on seven controlled synthetic documents](VERIFICATION.md) are described with their actual conditions and limits. The public release walkthrough presents current 1.1 captures and a separately labelled historical 1.0 recording. It is separate from the locally installed application.
 
 Read [release scope](RELEASE_SCOPE.md), [architecture](ARCHITECTURE.md), the root README and SECURITY.md before adapting the product to other environments. Application code and original synthetic examples use MIT; third-party packages keep their upstream licenses and notices.
+
+## Current 1.2 release
+
+**Counterfoil 1.2.0** uses a distinct working interface: Document Bench: original invoice beside fields, source coordinates, matching exceptions and retained decisions. Current captures come from the actual local application. [Paired design QA](../design-qa.md) and [implementation CI](https://github.com/SemmAlexx/counterfoil/actions/runs/48831520672) record the observations; the original verification below remains historical evidence. The retained 1.0 video shows the earlier name/interface.
+
+23 domain/contract checks and 22 browser scenarios passed on the implementation commit. Printed-English labels, simple item rows, USD and whole quantities. Unknown layouts need manual review. No external accounting/email/payment integration or general OCR accuracy guarantee.

@@ -79,3 +79,9 @@ a license/private-file inventory precede publication.
 No live email, arbitrary handwriting accuracy, external accounting API, tax/legal
 validation, payment execution, production load or independent security audit was
 performed. The project is independently authored reference work, not a client case.
+
+## Current 1.2 release
+
+**Counterfoil 1.2.0** uses a distinct working interface: Document Bench: original invoice beside fields, source coordinates, matching exceptions and retained decisions. Current captures come from the actual local application. [Paired design QA](../design-qa.md) and [implementation CI](https://github.com/SemmAlexx/counterfoil/actions/runs/48831520672) record the observations; the original verification below remains historical evidence. The retained 1.0 video shows the earlier name/interface.
+
+23 domain/contract checks and 22 browser scenarios passed on the implementation commit. Printed-English labels, simple item rows, USD and whole quantities. Unknown layouts need manual review. No external accounting/email/payment integration or general OCR accuracy guarantee.

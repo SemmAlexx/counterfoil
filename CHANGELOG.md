@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 — 2026-12-11
+
+- Rename InvoiceDock to Counterfoil; preserve runtime compatibility and repository history.
+- Document Bench: original invoice beside fields, source coordinates, matching exceptions and retained decisions.
+- Publish current real captures, paired visual checks and a distinct public presentation.
+- Record full implementation checks and retain original release evidence; label the older video.
+
 ## 1.1.0 — 2026-12-11
 
 - Replace the sidebar/KPI dashboard with Document Bench: the actual original invoice beside a continuous field, matching and decision inspector.

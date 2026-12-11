@@ -1,0 +1,30 @@
+{
+  "release": "1.1.0",
+  "checked": "2026-12-11",
+  "platforms": [
+    "macOS Apple Silicon native app and browser interaction checks",
+    "ubuntu-24.04 clean CI install/OCR/build/browser regression"
+  ],
+  "scope": "Actual local Document Bench app; public site presents current captures and a labelled historical 1.0 recording.",
+  "implementationCommit": "db07e9bedf5b9643ad3fccd02469600777680c4d",
+  "implementationCiRun": "https://github.com/SemmAlexx/invoicedock/actions/runs/48792858976",
+  "ciConclusion": "success",
+  "checks": {
+    "domainPersistencePassed": 23,
+    "browserHttpPassed": 22,
+    "browserRetries": 0,
+    "controlledOcrFieldGroups": {
+      "matched": 63,
+      "total": 63,
+      "documents": 7
+    },
+    "typecheckBuildPassed": true,
+    "npmAuditKnownVulnerabilities": 0,
+    "designQa": "passed",
+    "sourceHistorySecrets": 0
+  },
+  "dependencyChange": "Added @phosphor-icons/react 2.1.10 (MIT); updated lock and full license inventory.",
+  "privateStateExcluded": true,
+  "originalSyntheticExamples": true,
+  "previousReleaseRecord": "evidence/release-1.0-verification.json"
+}

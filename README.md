@@ -1,5 +1,10 @@
 # Counterfoil
 
+**Current release: [Counterfoil 1.2.0](https://github.com/SemmAlexx/counterfoil/releases/tag/v1.2.0).** Document Bench: original invoice beside fields, source coordinates, matching exceptions and retained decisions. [Current product captures](https://semmalexx.github.io/counterfoil/) · [Design checks](design-qa.md) · [Name and compatibility](docs/NAME_CHANGE.md).
+
+The full application runs locally. Public pages contain actual captures and a clearly labelled historical 1.0 recording. Printed-English labels, simple item rows, USD and whole quantities. Unknown layouts need manual review. No external accounting/email/payment integration or general OCR accuracy guarantee.
+
+
 **Local product release 1.2** · [Watch the real product](https://semmalexx.github.io/counterfoil/) · [Download release](https://github.com/SemmAlexx/counterfoil/releases/tag/v1.2.0) · [User guide](docs/USER_GUIDE.md) · [Released scope](docs/RELEASE_SCOPE.md)
 
 The public walkthrough contains current 1.1 application captures. Its separately labelled 1.0 recording preserves the earlier workflow. Install the full application on your own machine with the prerequisite check, installer and launcher in the user guide.
