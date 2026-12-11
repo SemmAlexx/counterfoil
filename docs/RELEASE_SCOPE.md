@@ -1,10 +1,10 @@
-# InvoiceDock 1.0 — released scope
+# InvoiceDock 1.1 — released scope
 
 ## Delivered product
 
 A local OCR invoice review tool with source highlights, purchase-order and receipt matching, versioned human decisions and approved-only exports.
 
-This release completes the documented local workflow below. Version 1.0 identifies this declared scope, not unlimited features or production certification.
+This release completes the documented local workflow below. Version 1.1 identifies this declared scope, not unlimited features or production certification.
 
 - Open a synthetic invoice recognized through actual local PDF/PNG rasterization and OCR.
 - Inspect the source markers and compare the proposal against purchase orders and received units.
@@ -16,7 +16,7 @@ This release completes the documented local workflow below. Version 1.0 identifi
 - Original application and backend, committed dependency locks, readable source and MIT application license.
 - Prerequisite check, explicit installation/production build and local launch through `node scripts/product.mjs`.
 - [User guide](USER_GUIDE.md), persistence/recovery notes, security boundary and architecture.
-- Public release walkthrough using actual screenshots and a real local recording. No hosted backend is implied by that page.
+- Public release walkthrough using current 1.1 screenshots and a separately labelled historical 1.0 recording. No hosted backend is implied by that page.
 - Source release archive with generated credentials, private workspaces, models, SDKs, node_modules, database files and build caches excluded.
 
 ## Acceptance and limits

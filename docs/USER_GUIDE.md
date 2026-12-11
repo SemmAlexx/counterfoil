@@ -1,4 +1,4 @@
-# InvoiceDock 1.0 — user guide
+# InvoiceDock 1.1 — user guide
 
 A local OCR invoice review tool with source highlights, purchase-order and receipt matching, versioned human decisions and approved-only exports.
 
@@ -22,6 +22,12 @@ No sign-in is required on loopback. This is a single-operator tool; do not expos
 
 ## Complete the workflow
 
+Use **Review queue** in the header to search/filter records or the adjacent arrows
+to step through them. The **Workspace actions** menu contains upload, approved CSV
+export and reference/help navigation. Source crosshairs inspect original OCR rows;
+**Match evidence** and **Decision history** open the retained supporting details.
+Unsaved edits must be kept or explicitly discarded before switching documents.
+
 1. Open a synthetic invoice recognized through actual local PDF/PNG rasterization and OCR.
 2. Inspect the source markers and compare the proposal against purchase orders and received units.
 3. Record corrections with a reason; approve only after all deterministic checks pass.
@@ -41,6 +47,6 @@ This is an original self-initiated product developed with AI assistance. Public 
 
 ## Evidence and handover
 
-[23 domain/persistence checks and 21 browser/HTTP scenarios; 63/63 field groups on seven controlled synthetic documents](VERIFICATION.md) are described with their actual conditions and limits. The public release walkthrough presents actual captures and a real local recording. It is separate from the locally installed application.
+[23 domain/persistence checks and 21 browser/HTTP scenarios; 63/63 field groups on seven controlled synthetic documents](VERIFICATION.md) are described with their actual conditions and limits. The public release walkthrough presents current 1.1 captures and a separately labelled historical 1.0 recording. It is separate from the locally installed application.
 
 Read [release scope](RELEASE_SCOPE.md), [architecture](ARCHITECTURE.md), the root README and SECURITY.md before adapting the product to other environments. Application code and original synthetic examples use MIT; third-party packages keep their upstream licenses and notices.

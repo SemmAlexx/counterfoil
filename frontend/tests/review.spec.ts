@@ -70,6 +70,35 @@ test("fresh workspace performs real OCR and retains all three synthetic records"
     fullPage: true,
   });
 });
+test("switching documents preserves unsaved fields until explicitly discarded", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.getByLabel("total", { exact: true }).fill("661.00");
+  await page
+    .getByRole("button", { name: "Previous document", exact: true })
+    .click();
+  await expect(
+    page.getByRole("alertdialog", { name: "Unsaved corrections" }),
+  ).toBeVisible();
+  await page
+    .getByRole("button", { name: "Keep reviewing", exact: true })
+    .click();
+  await expect(page.getByLabel("total", { exact: true })).toHaveValue("661.00");
+  await page
+    .getByRole("button", { name: "Previous document", exact: true })
+    .click();
+  await page
+    .getByRole("button", { name: "Discard and switch", exact: true })
+    .click();
+  await expect(page.getByLabel("invoice", { exact: true })).toHaveValue(
+    "NS-2049",
+  );
+  await page
+    .getByRole("button", { name: "Next document", exact: true })
+    .click();
+  await expect(page.getByLabel("total", { exact: true })).toHaveValue("660.00");
+});
 test("source marker highlights an observed OCR line on the original rendered page", async ({
   page,
 }) => {
@@ -105,6 +134,7 @@ test("human reason enables approval; only approved record appears in real CSV do
   await expect(page.getByRole("status")).toContainText("Review recorded");
   expect((await find(request, "northstar-clean.pdf")).status).toBe("approved");
   const promise = page.waitForEvent("download");
+  await page.getByLabel("Workspace actions", { exact: true }).click();
   await page
     .getByRole("link", { name: "Export approved", exact: false })
     .click();
@@ -159,6 +189,7 @@ test("received units already consumed by approval reduce the next invoice availa
   expect(d.matching[0].available).toBe(3);
   expect((await act(request, d, "approve")).status()).toBe(422);
   await page.goto("/");
+  await page.getByLabel("Open document queue", { exact: true }).click();
   await page.locator(".document-card").filter({ hasText: "NS-2050" }).click();
   await page
     .getByRole("button", { name: "Match evidence", exact: true })
@@ -179,6 +210,7 @@ test("price correction is saved with a reason and original OCR remains inspectab
   request,
 }) => {
   await page.goto("/");
+  await page.getByLabel("Open document queue", { exact: true }).click();
   await page.locator(".document-card").filter({ hasText: "NS-2049" }).click();
   await expect(
     page.getByLabel("Line 1 unitPrice", { exact: true }),
@@ -382,6 +414,7 @@ test("evidence download retains original OCR, corrections and human decisions", 
   request,
 }) => {
   await page.goto("/");
+  await page.getByLabel("Open document queue", { exact: true }).click();
   await page.locator(".document-card").filter({ hasText: "NS-2049" }).click();
   await page
     .getByRole("button", { name: "Decision history", exact: true })
@@ -438,6 +471,7 @@ for (const width of [1600, 1440, 768, 390, 320])
         ).toBe(true);
       }
       if (width === 390) {
+        await page.getByLabel("Workspace actions", { exact: true }).click();
         await page
           .getByRole("button", { name: "Review queue", exact: true })
           .click();

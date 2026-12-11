@@ -1,6 +1,6 @@
 {
   "name": "invoicedock",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "license": "MIT",
@@ -21,6 +21,7 @@
   },
   "dependencies": {
     "@napi-rs/canvas": "1.2.1",
+    "@phosphor-icons/react": "2.1.10",
     "@tesseract.js-data/eng": "1.0.0",
     "pdf-lib": "1.17.1",
     "pdfjs-dist": "6.5.438",

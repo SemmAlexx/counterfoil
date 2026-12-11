@@ -1,8 +1,8 @@
 # InvoiceDock
 
-**Local product release 1.0** · [Watch the real product](https://semmalexx.github.io/invoicedock/) · [Download release](https://github.com/SemmAlexx/invoicedock/releases/tag/v1.0.0) · [User guide](docs/USER_GUIDE.md) · [Released scope](docs/RELEASE_SCOPE.md)
+**Local product release 1.1** · [Watch the real product](https://semmalexx.github.io/invoicedock/) · [Download release](https://github.com/SemmAlexx/invoicedock/releases/tag/v1.1.0) · [User guide](docs/USER_GUIDE.md) · [Released scope](docs/RELEASE_SCOPE.md)
 
-The public walkthrough contains actual screens and a real local recording. Install the full application on your own machine with the prerequisite check, installer and launcher in the user guide.
+The public walkthrough contains current 1.1 application captures. Its separately labelled 1.0 recording preserves the earlier workflow. Install the full application on your own machine with the prerequisite check, installer and launcher in the user guide.
 
 ### Reviewed, before recorded.
 
@@ -15,6 +15,18 @@ against purchase orders and goods received, and record an explicit human decisio
 This is a **local, single-operator reference** with synthetic examples. It has no
 email account, accounting connection, payment execution or production hosting.
 It does not assess tax compliance or claim universal document-extraction accuracy.
+
+## Document Bench · 1.1
+
+The original invoice takes the left side of the workspace. A continuous inspector
+holds the fields, line items, matching summary and required review reason beside
+it. The queue opens from the header; previous/next controls move between records.
+Source markers, detailed checks and decision history remain available. Switching
+records protects unsaved corrections. The mobile layout stacks the actual source
+above its inspector.
+
+The original PDF/PNG is rendered from uploaded bytes. It is never replaced by a
+generated invoice illustration. [Design comparison and browser checks](design-qa.md).
 
 ## Implemented
 
@@ -36,7 +48,7 @@ It does not assess tax compliance or claim universal document-extraction accurac
 - Bounded PDF/PNG input, same-origin write checks and an isolated test workspace.
   Existing services on the fixed loopback port are not replaced.
 
-![Actual quantity exception after an earlier approval consumes received units](docs/images/quantity-exception.png)
+![Actual quantity exception: invoice quantity exceeds received units](docs/images/quantity-exception.png)
 
 ## Run
 

@@ -12,6 +12,7 @@ does not claim authorship of the OCR engine, model, PDF renderer or UI runtime.
 | @napi-rs/canvas        | 1.2.1   | MIT                    | Native local image rendering        |
 | pdf-lib                | 1.17.1  | MIT                    | Original synthetic fixture creation |
 | React / React DOM      | 19.3.1  | MIT                    | Review interface                    |
+| @phosphor-icons/react | 2.1.10 | MIT | Review controls and document mark |
 | Vite                   | 8.4.2   | MIT                    | Frontend build                      |
 | TypeScript             | 5.9.3   | Apache-2.0             | Type checks                         |
 | Playwright             | 1.64.1  | Apache-2.0             | Chromium workflows                  |
@@ -28,7 +29,8 @@ Upstream projects: [Tesseract.js](https://github.com/naptha/tesseract.js),
 [PDF.js](https://github.com/mozilla/pdf.js),
 [canvas](https://github.com/Brooooooklyn/canvas),
 [pdf-lib](https://github.com/Hopding/pdf-lib),
-[React](https://github.com/facebook/react), [Vite](https://github.com/vitejs/vite),
+[React](https://github.com/facebook/react),
+[Phosphor](https://github.com/phosphor-icons/react), [Vite](https://github.com/vitejs/vite),
 [TypeScript](https://github.com/microsoft/TypeScript),
 [Playwright](https://github.com/microsoft/playwright).
 

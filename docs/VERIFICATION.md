@@ -3,6 +3,29 @@
 Recorded 11 December 2026 on Apple Silicon macOS, Node.js 26.7.0, Tesseract.js
 7.0.0, PDF.js 6.5.438 and Playwright 1.64.1. Pinned Linux CI runs the same commands.
 
+## Document Bench 1.1 redesign verification
+
+On 11 December 2026, the native production build and all **23 domain/persistence
+checks passed** after the UI change. The real app was opened in the Codex in-app
+browser against an isolated local SQLite workspace. Observed interactions included
+source-row highlights, approval with a required reason, immutable approved fields,
+reopening, a versioned price/total correction, original OCR retained after edits,
+quantity exceptions, queue search/empty results, and protection of unsaved edits.
+All three review tabs plus the reference/help views fitted 320, 768 and 1440 CSS
+pixel widths without horizontal page overflow; 390px mobile was also captured.
+The browser console returned no warnings or errors during those checks.
+
+The current automated browser suite contains **22 scenarios**, adding a regression
+for keeping/discarding unsaved edits while switching records. The original 1.0
+21-scenario result below is retained as historical evidence; inspect the current
+[CI runs](https://github.com/SemmAlexx/invoicedock/actions) for the new suite result.
+The download event could not be completed through the in-app browser automation;
+CSV/JSON download behavior remains covered by the automated browser suite.
+
+See [design QA](../design-qa.md) for paired comparisons at 1487 × 1058 CSS pixels.
+The new captures show the actual 1.1 app. The older video remains explicitly labelled
+as the 1.0 interface and is not presented as a recording of the redesign.
+
 ## Actual OCR evaluation
 
 Seven controlled synthetic printed-English fixtures: six actual PDFs rendered to
@@ -32,7 +55,7 @@ CSV formula protection, byte/business duplicates, repeat/stale approvals,
 cumulative allocations, reopening, approved immutability, reference freezing,
 reason validation, SQLite permissions and persistence/restart behavior.
 
-## Chromium and HTTP
+## Chromium and HTTP · historical 1.0 result
 
 **21 workflows passed**, one worker and no retries. Includes actual seeded OCR,
 source-row highlight on a rendered page, human approval and real CSV download,
@@ -46,7 +69,7 @@ review tabs and reference pages at widths 1600, 1440, 768, 390 and 320 pixels.
 The [review evidence](evidence/review-evidence.json) is an actual export after
 correcting and approving a synthetic price-exception fixture. It includes original
 OCR, corrected values, reviewer reasons, source hash and local decision history.
-Screenshots are browser captures from the test run. Operator labels represent the
+The 1.0 evidence JSON is retained; current screenshots are browser captures from the 1.1 native review. Operator labels represent the
 unauthenticated local workspace, not independently verified identities.
 
 TypeScript checking, production build, Node syntax checks and a full lockfile npm
