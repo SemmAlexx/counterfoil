@@ -1,47 +1,30 @@
 {
-  "release": "1.0.0",
+  "release": "1.1.0",
   "checked": "2026-12-11",
-  "platform": "macOS Apple Silicon",
-  "scope": "Original complete local workflow; public site is a recorded product walkthrough, not a hosted backend.",
-  "lockedInstallAndProductionBuild": true,
-  "prerequisiteCheck": true,
-  "checks": [
-    {
-      "check": "backend",
-      "exitCode": 0,
-      "summary": [
-        "\u2139 tests 23",
-        "\u2139 pass 23",
-        "\u2139 fail 0",
-        "\u2139 skipped 0"
-      ]
-    },
-    {
-      "check": "ocr-evaluation",
-      "exitCode": 0,
-      "summary": []
-    },
-    {
-      "check": "browser",
-      "exitCode": 0,
-      "summary": [
-        "21 passed (7.7s)"
-      ]
-    },
-    {
-      "check": "npm-audit",
-      "exitCode": 0,
-      "summary": []
-    },
-    {
-      "check": "showcase-build",
-      "exitCode": 0,
-      "summary": []
-    }
+  "platforms": [
+    "macOS Apple Silicon native app and browser interaction checks",
+    "ubuntu-24.04 clean CI install/OCR/build/browser regression"
   ],
-  "thirdPartyDependencyLocksUnchanged": [
-    "package-lock.json"
-  ],
-  "originalSyntheticPublicExamples": true,
-  "modelEvaluationRetained": null
+  "scope": "Actual local Document Bench app; public site presents current captures and a labelled historical 1.0 recording.",
+  "implementationCommit": "db07e9bedf5b9643ad3fccd02469600777680c4d",
+  "implementationCiRun": "https://github.com/SemmAlexx/invoicedock/actions/runs/48792858976",
+  "ciConclusion": "success",
+  "checks": {
+    "domainPersistencePassed": 23,
+    "browserHttpPassed": 22,
+    "browserRetries": 0,
+    "controlledOcrFieldGroups": {
+      "matched": 63,
+      "total": 63,
+      "documents": 7
+    },
+    "typecheckBuildPassed": true,
+    "npmAuditKnownVulnerabilities": 0,
+    "designQa": "passed",
+    "sourceHistorySecrets": 0
+  },
+  "dependencyChange": "Added @phosphor-icons/react 2.1.10 (MIT); updated lock and full license inventory.",
+  "privateStateExcluded": true,
+  "originalSyntheticExamples": true,
+  "previousReleaseRecord": "evidence/release-1.0-verification.json"
 }

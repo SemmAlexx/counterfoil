@@ -15,10 +15,9 @@ All three review tabs plus the reference/help views fitted 320, 768 and 1440 CSS
 pixel widths without horizontal page overflow; 390px mobile was also captured.
 The browser console returned no warnings or errors during those checks.
 
-The current automated browser suite contains **22 scenarios**, adding a regression
-for keeping/discarding unsaved edits while switching records. The original 1.0
-21-scenario result below is retained as historical evidence; inspect the current
-[CI runs](https://github.com/SemmAlexx/invoicedock/actions) for the new suite result.
+The current automated browser suite **passed all 22 scenarios with no retries**
+in [Linux CI](https://github.com/SemmAlexx/invoicedock/actions/runs/48792858976), adding a regression for keeping/discarding unsaved edits while switching records. The original 1.0
+21-scenario result below is retained as historical evidence; the linked CI run records the new suite result.
 The download event could not be completed through the in-app browser automation;
 CSV/JSON download behavior remains covered by the automated browser suite.
 

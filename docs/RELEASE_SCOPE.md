@@ -21,7 +21,7 @@ This release completes the documented local workflow below. Version 1.1 identifi
 
 ## Acceptance and limits
 
-The verification record documents 23 domain/persistence checks and 21 browser/HTTP scenarios; 63/63 field groups on seven controlled synthetic documents. Read [the actual record](VERIFICATION.md) for native/CI differences, bounded fixtures and retained limitations. Automated checks are not an independent audit or a guarantee for all possible inputs.
+The verification record documents 23 domain/persistence checks and 22 browser/HTTP scenarios; 63/63 field groups on seven controlled synthetic documents. Read [the actual record](VERIFICATION.md) for native/CI differences, bounded fixtures and retained limitations. Automated checks are not an independent audit or a guarantee for all possible inputs.
 
 Printed-English labels, simple item rows, USD and whole quantities. Unknown layouts need manual review. No external accounting/email/payment integration or general OCR accuracy guarantee.
 

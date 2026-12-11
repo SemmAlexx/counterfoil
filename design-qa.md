@@ -26,7 +26,7 @@ final result: passed
 
 ## Interaction and responsive checks
 
-The real browser verified: initial approval disabled without a reason; approval with reason; locked approved fields; persisted history after reload; reopening; correction of NS-2049 price/totals with recalculation; original 105.00 OCR row retained after saving 100.00; NS-2050 blocked by received quantity; queue search and empty state; keep/discard guard before record switching. CSV/JSON download events could not be completed in in-app automation and are covered by CI browser regression tests instead.
+The real browser verified: initial approval disabled without a reason; approval with reason; locked approved fields; persisted history after reload; reopening; correction of NS-2049 price/totals with recalculation; original 105.00 OCR row retained after saving 100.00; NS-2050 blocked by received quantity; queue search and empty state; keep/discard guard before record switching. CSV/JSON download events could not be completed in in-app automation and are verified by the passing Linux CI browser regression tests instead.
 
 Fields, match evidence, history, purchase orders and help had no page overflow at 320, 768 and 1440px. A full 390px capture is [included](docs/images/mobile.png). Large reference tables scroll inside their container. Browser error/warning logs were empty. Original/source controls retain accessible names; native modal dialog contains the keyboard focus for unsaved edits.
 
@@ -37,7 +37,7 @@ Fields, match evidence, history, purchase orders and help had no page overflow a
 - [x] Existing OCR, validation, correction, approval/rejection/reopen and evidence persistence.
 - [x] Required reason and unsaved-field protection.
 - [x] Matched viewport, paired full/focused comparisons, phone/tablet checks.
-- [x] 23 local domain tests and production build passed; automated browser regression suite retained and extended.
+- [x] 23 local domain tests and production build passed; all 22 automated browser/HTTP scenarios passed in [Linux CI](https://github.com/SemmAlexx/invoicedock/actions/runs/48792858976).
 
 ## Follow-up polish
 

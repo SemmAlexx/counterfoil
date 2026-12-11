@@ -107,7 +107,7 @@ The browser suite creates a fresh separate database and owns its server lifecycl
 stop a manually running instance first. Linux CI installs browser prerequisites
 with `npx playwright install --with-deps chromium`.
 
-Recorded results: **23 domain/persistence checks**, **21 actual Chromium/HTTP
+Recorded results: **23 domain/persistence checks**, **22 actual Chromium/HTTP
 workflows**, and **63/63 extraction field groups** on seven controlled synthetic
 documents. The groups include eight header fields and one entire line-item array
 per document; this is not a count of individual cells or general invoice accuracy.

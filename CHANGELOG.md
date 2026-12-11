@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.0 — 2026-12-11
+
+- Replace the sidebar/KPI dashboard with Document Bench: the actual original invoice beside a continuous field, matching and decision inspector.
+- Add compact searchable/filterable queue navigation and previous/next controls.
+- Protect unsaved corrections during document switching with an accessible native modal.
+- Preserve actual OCR source highlights, validation, correction history, approval/rejection/reopening and exports.
+- Add responsive phone/tablet layouts, current application captures and paired design QA.
+- Give the public product walkthrough its own document-review presentation; explicitly label the retained video as the earlier 1.0 interface.
+- Attribute the MIT-licensed Phosphor controls and update the locked dependency inventory.
+
 ## 1.0.0 — 2026-12-11
 
 - Release the documented complete local workflow with its original backend and explicit boundaries.
